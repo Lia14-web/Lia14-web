@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Liya M L
 
-<!--
-**Lia14-web/Lia14-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Embedded Engineer | IoT | RF & Antenna | R&D**
 
-Here are some ideas to get you started:
+I design and build embedded systems for IoT and communication applications, with 8+ years of R&D experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔧 **Microcontrollers:** ESP32, STM32, Arduino, TMS320F28379D, MSP430
+- 📡 **Protocols:** I2C, SPI, MQTT, LoRa, GSM/GPRS, Bluetooth
+- 📶 **RF & Antenna:** Beamforming algorithms, Microstrip patch antenna (HFSS)
+- 🖥️ **PCB & Tools:** KiCad, Keil uVision, LabVIEW, MATLAB, Python
+
+📄 **14+ IEEE publications** | Conference presenter (PIERS, MPCIT, ICCECE)
+
+🔭 Currently working on: Hardware implementation of antenna beamforming algorithms
+
+📫 How to reach me: liyaml411@gmail.com
+
+🔗 [https://www.linkedin.com/in/liya-m-l/]

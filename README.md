@@ -9,7 +9,7 @@ I design and build embedded systems for IoT and communication applications, with
 - 📶 **RF & Antenna:** Beamforming algorithms, Microstrip patch antenna (HFSS)
 - 🖥️ **PCB & Tools:** KiCad, Keil uVision, LabVIEW, MATLAB, Python
 
-📄 **14+ IEEE publications** | Conference presenter (PIERS, MPCIT, ICCECE)
+📄 **15+ IEEE publications** | Conference presenter (PIERS, MPCIT, ICCECE)
 
 🔭 Currently working on: Hardware implementation of antenna beamforming algorithms
 
